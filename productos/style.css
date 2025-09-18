@@ -1,0 +1,39 @@
+/* Estilos del formulario de cotización */
+.cotizacion-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  max-width: 500px;
+  margin: 20px auto;
+  background: #1e1e1e;
+  padding: 20px;
+  border-radius: 12px;
+}
+.cotizacion-form label {
+  font-weight: bold;
+  color: #f4f4f4;
+}
+.cotizacion-form input,
+.cotizacion-form select,
+.cotizacion-form textarea {
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  background: #2a2a2a;
+  color: #f4f4f4;
+}
+.cotizacion-form button {
+  background: #00c3ff;
+  color: #fff;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.cotizacion-form button:hover {
+  background: #0099cc;
+}
+
+

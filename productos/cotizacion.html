@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cotización - RTK</title>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+</head>
+<body class="bg-gray-900 text-gray-200">
+
+  <!-- Header -->
+  <header class="bg-gray-800 shadow-md">
+    <div class="max-w-7xl mx-auto flex justify-between items-center p-4">
+      <h1 class="text-2xl font-bold text-cyan-400">RTK</h1>
+      <nav class="space-x-6">
+        <a href="../index.html" class="hover:text-cyan-400">Inicio</a>
+        <a href="index.html" class="hover:text-cyan-400">Productos</a>
+        <a href="../servicios/index.html" class="hover:text-cyan-400">Servicios</a>
+        <a href="../proyectos/index.html" class="hover:text-cyan-400">Proyectos</a>
+        <a href="../index.html#contacto" class="hover:text-cyan-400">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="text-center py-16">
+    <h2 class="text-4xl font-bold text-pink-400">Solicita una Cotización</h2>
+    <p class="mt-4 text-lg text-gray-400">Dinos lo que necesitas y nuestro equipo te enviará una propuesta personalizada.</p>
+  </section>
+
+  <!-- Formulario -->
+  <section class="max-w-3xl mx-auto px-6 pb-16">
+    <form action="#" method="POST" class="bg-gray-800 rounded-2xl shadow-lg p-8 space-y-6">
+
+      <!-- Nombre -->
+      <div>
+        <label for="nombre" class="block text-gray-300 font-medium">Nombre completo</label>
+        <input id="nombre" name="nombre" type="text" required
+          class="w-full p-3 mt-2 rounded-lg bg-gray-700 text-white focus:outline-none focus:ring-2 focus:ring-pink-400">
+      </div>
+
+      <!-- Correo -->
+      <div>
+        <label for="correo" class="block text-gray-300 font-medium">Correo electrónico</label>
+        <input id="correo" name="correo" type="email" required
+          class="w-full p-3 mt-2 rounded-lg bg-gray-700 text-white focus:outline-none focus:ring-2 focus:ring-pink-400">
+      </div>
+
+      <!-- Teléfono -->
+      <div>
+        <label for="telefono" class="block text-gray-300 font-medium">Teléfono</label>
+        <input id="telefono" name="telefono" type="tel"
+          class="w-full p-3 mt-2 rounded-lg bg-gray-700 text-white focus:outline-none focus:ring-2 focus:ring-pink-400">
+      </div>
+
+      <!-- Producto/Servicio -->
+      <div>
+        <label for="producto" class="block text-gray-300 font-medium">Producto o Servicio</label>
+        <select id="producto" name="producto" required
+          class="w-full p-3 mt-2 rounded-lg bg-gray-700 text-white focus:outline-none focus:ring-2 focus:ring-pink-400">
+          <option value="">Selecciona una opción</option>
+          <option>Software</option>
+          <option>Soporte Técnico</option>
+          <option>Actualizaciones</option>
+          <option>Otro</option>
+        </select>
+      </div>
+
+      <!-- Detalles -->
+      <div>
+        <label for="detalles" class="block text-gray-300 font-medium">Detalles de la solicitud</label>
+        <textarea id="detalles" name="detalles" rows="4" required
+          class="w-full p-3 mt-2 rounded-lg bg-gray-700 text-white focus:outline-none focus:ring-2 focus:ring-pink-400"></textarea>
+      </div>
+
+      <!-- Botón -->
+      <button type="submit"
+        class="w-full bg-pink-400 text-gray-900 py-3 px-6 rounded-lg font-bold hover:bg-pink-500 transition duration-300">
+        Enviar Cotización
+      </button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-800 text-center py-6 text-gray-400">
+    <p>&copy; 2025 RTK - Todos los derechos reservados</p>
+  </footer>
+
+</body>
+</html>
